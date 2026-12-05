@@ -1,0 +1,105 @@
+# to jest komentarz wieloliniowy. W tejże dokumentacji posłużą do wyjaśniania podstaw języka Simple. Simple nie będzie mieć komentarzy jednoliniowych - zamiast nich będzie trzeba użyć komentarzy wieloliniowych#
+# Ważne - w Simple średniki są opcjonalne, wielkość liter ma znaczenie, podobnie jak odstępy#
+# 1 okno tekstowe:#
+# Aby wyświetlić tekst w oknie tekstowym (np. w terminalu), trzeba użyć metody print(), np.:# 
+print("Hello World");
+# Z kolei, aby pobrać tekst od użytkownika w oknie tekstowym (np. w terminalu), trzeba użyć metody input(), np.:#
+string text = input("Napisz cokolwiek: ");
+#2  Typy danych:
+ 2.1.1 int - liczba całkowita;
+ 2.1.2 float - liczba zmiennoprzecinkowa;
+ 2.1.3 decimal - liczba zmiennoprzecinkowa o stałej precyzji;
+ 2.1.3 complex - liczba zespolona;
+ 2.1.4 char - pojedynczy znak;
+ 2.1.5 string - napis;
+ 2.1.6 boolean - wartości logiczne;
+ 2.1.7 array - tablica;
+ 2.1.8 tuple - krotka;
+ 2.1.9 dictionary - słownik;
+ 2.1.10 set - zbiór;#
+ 2.2 aby rzutować typ danych na inny, do wybranego typu danych trzeba dopisać nawias ()
+ i w nim wpisać wartość do przekorwertowania.
+#3.1 Operatory matematyczne:
+ 3.1.1 + dodawanie;
+ 3.1.2 - odejmowanie;
+ 3.1.3 * mnożenie;
+ 3.1.4 / dzielenie;
+ 3.1.5 // dzielenie całkowite;
+ 3.1.6 % modulo;
+ 3.1.7 ** potęgowanie;#
+#3.2 Operatory logiczne:
+ 3.2.1 not - negacja;
+ 3.2.2 and - koniukcja;
+ 3.2.3 or  - alternatywa;
+ 3.2.4 in - przynależność#
+#3.3 Operatory porównania:
+ 3.3.1 == sprawdza, czy wartości są równe;
+ 3.3.2 != sprawdza, czy wartości nie są równe;
+ 3.3.3 > sprawdza, czy wartość po lewej stronie jest większa od wartości po prawej stronie;
+ 3.3.4 < sprawdza, czy wartość po lewej stronie jest mniejsza od wartości po prawej stronie;
+ 3.3.5 >= sprawdza, czy wartość po lewej stronie jest większa bądź równa od wartości po prawej stronie;
+ 3.3.6 <= sprawdza, czy wartość po lewej stronie jest mniejsza bądź równa od wartości po prawej stronie;#
+#3.4 Operatory przypisania:
+ 3.4.1 = przypisuje wartość do zmiennej;
+ 3.4.2 += dodaje wartość i przypisuje wynik;
+ 3.4.3 -= odejmuje wartość i przypisuje wynik;
+ 3.4.4 *= mnoży wartość i przypisuje wynik;
+ 3.4.5 /= dzieli wartość i przypisuje wynik;
+ 3.4.6 //= dzieli całkowicie i przypisuje wynik;
+ 3.4.7 %= dzieli z resztą i przypisuje wynik;
+ 3.4.8 **= potęguje i przypisuje wynik;#
+#3.5 Operatory bitowe:
+ 3.5.1 & iloczyn bitowy;
+ 3.5.2 | suma bitowa;
+ 3.5.3 ^ różnica symetryczna;
+ 3.5.4 ~ negacja bitowa;
+ 3.5.5 << przesunięcie w lewo;
+ 3.5.6 >> przesunięcie w prawo;#
+#3.6 Operatory tekstowe:
+ Są takie same jak matematyczne operatory dodawania i mnożenia, ale działają dla napisów.#
+#3.7 Operator trójargumentowy:
+ warunek ? wyrażenie_jeśli_prawda : wyrażenie_jeśli_fałsz #
+#3.8 Operatory iteracji:
+ 3.8.1
+#4 Zmienne:
+4.1 Deklaracja zmiennych przebiega poprzez przypisanie danej zmiennej wartości po raz pierwszy, a także określenia typu zmiennej;
+4.2 Aby przypisać wartości do zmiennej trzeba podać jej nazwę, operator przypisania i wartość do przypisania;
+4.3 Zasady nazewnictwa zmiennych:
+ 4.3.1 Nazwa zmiennej musi zaczynać się od znaku podkreślenia lub litery z alfabetu łacińskiego;
+ 4.3.2 W nazwie zmiennej może być znak podkreślenia, litery z alfabetu łacińskiego i cyfry;
+ 4.3.3 Zabrania się używać jako nazwy zmiennych słów kluczowych języka Simple;
+ 4.3.4 Zabrania się używać spacji i znaków specjalnych;
+ 4.3.5 Zaleca używać się snake_case, a w nazwach stałych są SCREAMING_SNAKE_CASE;
+4.4 Aby zasięg zmiennej był globalny, trzeba dopisać przy jej deklaracji słowo kluczowe global;
+4.5 Stałe:
+ 4.5.1 przed deklaracją stałej trzeba dopisać przy jej deklaracji słowo kluczowe const;
+ 4.5.2 próba przypisania wartości do stałej kończy się błędem;
+4.6 Aby rzutować typ zmiennej, trzeba zadeklarować zmienną po raz kolejny, pomijając jej zasięg;#
+#5 Instrukcje warunkowe:
+ 5.1 słowo kluczowe if wykonuje instrukcje w nawiasie klamrowym (alternatywnie można użyć za warunkiem dwukropka i instrukcje zapisać we wcięciu), jeżeli warunek wyrażony za nim ma wartość true;
+ 5.2 jeżeli chcemy określić, jakie instrukcje się wykonają, gdy warunek z instrukcji if nie zostanie spełniony lub ani jeden z elseif lub elif, należy użyć słowa kluczowego else bez żadnego warunku;
+ 5.3 Gdy jest więcej niż dwie rózne możliwości warunków, można użyć dwóch różnych konstrukcji:
+  5.3.1 można rozbudować instrukcję if else poprzez danie warunków ze słowami kluczowymi elseif lub elif między if a else;
+  5.3.2 można użyć funkcji switch w składni: 
+   switch(zmienna_do_ktorej_dobieramy_warunki):
+	case x:
+	    instrukcje_do_wykonania_w_przypadku_x()
+	case y:
+	    instrukcje_do_wykonania_w_przypadku_y()
+	case z:
+	    instrukcje_do_wykonania_w_przypadku_z()
+	default:
+	    instrukcje_do_wykonania_gdy_żaden_z_poniższych_warunków_nie_jest_spelniony()
+Zamiast dwukropków można użyć nawiasów klamrowych#
+#6. Pętle:
+ 6.1. Pętla for element_sekwencji in sekwencja - po tym wyrażeniu w nawiasie klamrowym (lub po dwukropku z zachowaniem wcięć) wypisujemy instrukcje które mają się wykonać dla każdego elementu;
+ 6.2. Pętla for(zmienna_sterująca, wartość_początkowa, wartość_końcowa,krok) w niej wypisujemy instrukcje tak jak  w C. Parametry opcjonalne to wartość_początkowa i krok.
+ 6.3. Pętla while(warunek) wykonuje instrukcje określone w bloku tak długo dopóki warunek zostaje spełniony
+
+
+
+ 
+ 
+
+
+ 
